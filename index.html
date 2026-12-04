@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TFT Stats: ranked Teamfight Tactics meta, comps, units and items</title>
+<meta name="description" content="TFT Stats is a lightweight desktop app that turns ranked Teamfight Tactics matches into a comp tier list, unit and item statistics, and best builds.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="./"><span class="logo">T</span>TFT Stats</a>
+  <nav>
+    <a href="#features" data-en="Features" data-vi="Tính năng">Features</a>
+    <a href="#how" data-en="How it works" data-vi="Cách hoạt động">How it works</a>
+    <a href="#screens" data-en="Screenshots" data-vi="Hình ảnh">Screenshots</a>
+    <a href="privacy.html" data-en="Privacy" data-vi="Quyền riêng tư">Privacy</a>
+    <button id="lang" type="button" aria-label="Switch language">Tiếng Việt</button>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-text">
+      <h1 data-en="Know the ranked meta before you queue." data-vi="Nắm meta rank trước khi vào trận.">Know the ranked meta before you queue.</h1>
+      <p class="lead" data-en="TFT Stats turns thousands of ranked Teamfight Tactics matches into a clear comp tier list, unit and item statistics, and the builds that actually win. Fast, lightweight desktop app."
+         data-vi="TFT Stats tổng hợp hàng nghìn trận rank Đấu Trường Chân Lý thành bảng xếp hạng đội hình, thống kê tướng và trang bị, cùng những build thắng nhiều nhất. Ứng dụng desktop nhẹ và nhanh.">TFT Stats turns thousands of ranked Teamfight Tactics matches into a clear comp tier list, unit and item statistics, and the builds that actually win. Fast, lightweight desktop app.</p>
+      <div class="cta">
+        <span class="btn primary disabled" data-en="Download: coming soon" data-vi="Tải về: sắp ra mắt">Download: coming soon</span>
+        <a class="btn" href="#features" data-en="See features" data-vi="Xem tính năng">See features</a>
+      </div>
+      <p class="small" data-en="Windows and macOS · Free · No Riot account or API key needed"
+         data-vi="Windows và macOS · Miễn phí · Không cần tài khoản Riot hay API key">Windows and macOS · Free · No Riot account or API key needed</p>
+    </div>
+    <img class="shot hero-shot" src="img/comps.jpg" alt="Comp tier list in TFT Stats" width="1440" height="1100">
+  </section>
+
+  <section id="features" class="features">
+    <h2 data-en="What you get" data-vi="Bạn có gì">What you get</h2>
+    <div class="cards">
+      <article>
+        <h3 data-en="Comp tier list" data-vi="Xếp hạng đội hình">Comp tier list</h3>
+        <p data-en="Every popular team comp ranked S to D by sample-size-adjusted average placement. Each comp shows its playstyle (reroll, fast 8, fast 9), active traits, the standard board with stars and items, and average place, pick rate, win rate and top 4."
+           data-vi="Các đội hình phổ biến được xếp hạng S đến D theo hạng trung bình đã hiệu chỉnh cỡ mẫu. Mỗi đội hình có kiểu chơi (reroll, lên 8, lên 9), trait kích hoạt, bàn cờ chuẩn với sao và trang bị, cùng hạng TB, tỉ lệ chọn, tỉ lệ thắng và top 4.">Every popular team comp ranked S to D by sample-size-adjusted average placement. Each comp shows its playstyle (reroll, fast 8, fast 9), active traits, the standard board with stars and items, and average place, pick rate, win rate and top 4.</p>
+      </article>
+      <article>
+        <h3 data-en="Comp details" data-vi="Chi tiết đội hình">Comp details</h3>
+        <p data-en="Open any comp to see the board at each level, the final-level distribution, how the carry performs at each star level, and the best 3-item builds for every unit."
+           data-vi="Mở một đội hình để xem bàn cờ theo từng level, phân bố level cuối trận, hiệu quả của tướng chủ lực theo số sao, và build 3 món tốt nhất cho từng tướng.">Open any comp to see the board at each level, the final-level distribution, how the carry performs at each star level, and the best 3-item builds for every unit.</p>
+      </article>
+      <article>
+        <h3 data-en="Units" data-vi="Tướng">Units</h3>
+        <p data-en="Tier, average placement, win and top 4 rate, frequency and popular items for every unit, filterable by cost. Click a unit for its most common builds and best items."
+           data-vi="Tier, hạng trung bình, tỉ lệ thắng và top 4, tần suất và trang bị phổ biến của từng tướng, lọc theo giá. Bấm vào tướng để xem build phổ biến và trang bị tốt nhất.">Tier, average placement, win and top 4 rate, frequency and popular items for every unit, filterable by cost. Click a unit for its most common builds and best items.</p>
+      </article>
+      <article>
+        <h3 data-en="Items" data-vi="Trang bị">Items</h3>
+        <p data-en="Completed items, emblems, radiants and artifacts ranked by place change: how much an item improves its holder's placement compared with that unit's average. See which units use each item best."
+           data-vi="Trang bị hoàn chỉnh, ấn, radiant và artifact được xếp theo Place Change, tức món đồ giúp tướng cầm nó lên bao nhiêu hạng so với mức trung bình của tướng đó. Xem tướng nào dùng món đó tốt nhất.">Completed items, emblems, radiants and artifacts ranked by place change: how much an item improves its holder's placement compared with that unit's average. See which units use each item best.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="how" class="how">
+    <h2 data-en="How it works" data-vi="Cách hoạt động">How it works</h2>
+    <ol>
+      <li data-en="Our server samples recent matches of ranked players (Platinum to Challenger) through the official Riot Games API."
+          data-vi="Máy chủ của chúng tôi lấy mẫu các trận gần đây của người chơi rank (Bạch Kim đến Thách Đấu) qua Riot Games API chính thức.">Our server samples recent matches of ranked players (Platinum to Challenger) through the official Riot Games API.</li>
+      <li data-en="Matches are combined into statistics every few hours. Only aggregated numbers are published; no individual player is ranked or tracked."
+          data-vi="Các trận được tổng hợp thành thống kê vài giờ một lần. Chỉ số liệu tổng hợp được công bố; không xếp hạng hay theo dõi cá nhân người chơi nào.">Matches are combined into statistics every few hours. Only aggregated numbers are published; no individual player is ranked or tracked.</li>
+      <li data-en="The app downloads the latest statistics. You do not need an API key, a Riot login or an account with us."
+          data-vi="Ứng dụng tải thống kê mới nhất về. Bạn không cần API key, không cần đăng nhập Riot, không cần tài khoản với chúng tôi.">The app downloads the latest statistics. You do not need an API key, a Riot login or an account with us.</li>
+    </ol>
+    <p class="note" data-en="TFT Stats does not read or modify the game client, has no in-game overlay and does not automate play."
+       data-vi="TFT Stats không đọc hay can thiệp vào client game, không có lớp phủ trong trận và không tự động chơi.">TFT Stats does not read or modify the game client, has no in-game overlay and does not automate play.</p>
+  </section>
+
+  <section id="screens" class="screens">
+    <h2 data-en="Screenshots" data-vi="Hình ảnh">Screenshots</h2>
+    <figure><img class="shot" src="img/compsopen.jpg" alt="Comp details" loading="lazy" width="1440" height="1100">
+      <figcaption data-en="Comp details: boards by level, final levels, carry stars and builds per unit" data-vi="Chi tiết đội hình: bàn cờ theo level, level cuối trận, sao tướng chủ lực và build từng tướng">Comp details: boards by level, final levels, carry stars and builds per unit</figcaption></figure>
+    <figure><img class="shot" src="img/units.jpg" alt="Unit statistics" loading="lazy" width="1440" height="800">
+      <figcaption data-en="Units: tiers, placement, builds and best items" data-vi="Tướng: tier, hạng, build và trang bị tốt nhất">Units: tiers, placement, builds and best items</figcaption></figure>
+    <figure><img class="shot" src="img/items.jpg" alt="Item statistics" loading="lazy" width="1440" height="800">
+      <figcaption data-en="Items: place change and best holders" data-vi="Trang bị: Place Change và tướng dùng tốt nhất">Items: place change and best holders</figcaption></figure>
+    <p class="small" data-en="Screenshots use real ranked data from the VN server during development; numbers change with every patch."
+       data-vi="Ảnh chụp dùng dữ liệu rank thật từ server VN trong quá trình phát triển; số liệu thay đổi theo từng bản cập nhật.">Screenshots use real ranked data from the VN server during development; numbers change with every patch.</p>
+  </section>
+</main>
+
+<footer>
+  <p><a href="privacy.html" data-en="Privacy policy" data-vi="Chính sách quyền riêng tư">Privacy policy</a> · © 2026 TFT Stats</p>
+  <p class="legal">TFT Stats isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.</p>
+</footer>
+<script src="lang.js"></script>
+</body>
+</html>
